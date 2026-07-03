@@ -1,0 +1,32 @@
+{
+    "country": "澳大利亚",
+    "head_coach": "托尼·波波维奇",
+    "players": [
+        {"name_cn": "马修·瑞安", "number": 1, "position": "门将"},
+        {"name_cn": "帕特里克·比奇", "number": 18, "position": "门将"},
+        {"name_cn": "伊佐", "number": 12, "position": "门将"},
+        {"name_cn": "乔丹·博斯", "number": 5, "position": "后卫"},
+        {"name_cn": "苏塔", "number": 19, "position": "后卫"},
+        {"name_cn": "比伊奇", "number": 16, "position": "后卫"},
+        {"name_cn": "奇尔卡蒂", "number": 3, "position": "后卫"},
+        {"name_cn": "伯吉斯", "number": 21, "position": "后卫"},
+        {"name_cn": "杰里亚", "number": 6, "position": "后卫"},
+        {"name_cn": "德格内克", "number": 2, "position": "后卫"},
+        {"name_cn": "卢卡斯·赫林顿", "number": 25, "position": "后卫"},
+        {"name_cn": "意大利诺", "number": 4, "position": "后卫"},
+        {"name_cn": "杰克逊·欧文", "number": 22, "position": "中场"},
+        {"name_cn": "梅特卡夫", "number": 8, "position": "中场"},
+        {"name_cn": "赫鲁斯蒂奇", "number": 10, "position": "中场"},
+        {"name_cn": "艾登·奥尼尔", "number": 13, "position": "中场"},
+        {"name_cn": "奥孔·恩斯特勒", "number": 24, "position": "中场"},
+        {"name_cn": "特里温", "number": 15, "position": "中场"},
+        {"name_cn": "德夫林", "number": 14, "position": "中场"},
+        {"name_cn": "沃尔帕托", "number": 20, "position": "中场"},
+        {"name_cn": "伊兰昆达", "number": 17, "position": "前锋"},
+        {"name_cn": "韦卢皮莱", "number": 23, "position": "前锋"},
+        {"name_cn": "马比尔", "number": 11, "position": "前锋"},
+        {"name_cn": "穆罕默德-杜尔", "number": 9, "position": "前锋"},
+        {"name_cn": "马修·莱基", "number": 7, "position": "前锋"},
+        {"name_cn": "泰特·延吉", "number": 26, "position": "前锋"}
+    ]
+}

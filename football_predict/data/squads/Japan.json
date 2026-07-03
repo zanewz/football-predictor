@@ -1,0 +1,32 @@
+{
+    "country": "日本",
+    "head_coach": "森保一",
+    "players": [
+        {"name_cn": "铃木彩艳", "number": 1, "position": "门将"},
+        {"name_cn": "大迫敬介", "number": 12, "position": "门将"},
+        {"name_cn": "早川友基", "number": 23, "position": "门将"},
+        {"name_cn": "菅原由势", "number": 2, "position": "后卫"},
+        {"name_cn": "板仓滉", "number": 4, "position": "后卫"},
+        {"name_cn": "伊藤洋辉", "number": 21, "position": "后卫"},
+        {"name_cn": "谷口彰悟", "number": 3, "position": "后卫"},
+        {"name_cn": "濑古步梦", "number": 20, "position": "后卫"},
+        {"name_cn": "渡边刚", "number": 16, "position": "后卫"},
+        {"name_cn": "铃木淳之介", "number": 25, "position": "后卫"},
+        {"name_cn": "富安健洋", "number": 22, "position": "后卫"},
+        {"name_cn": "长友佑都", "number": 5, "position": "后卫"},
+        {"name_cn": "远藤航", "number": 6, "position": "中场"},
+        {"name_cn": "田中碧", "number": 7, "position": "中场"},
+        {"name_cn": "镰田大地", "number": 15, "position": "中场"},
+        {"name_cn": "佐野航大", "number": 24, "position": "中场"},
+        {"name_cn": "上田绮世", "number": 18, "position": "前锋"},
+        {"name_cn": "小川航基", "number": 19, "position": "前锋"},
+        {"name_cn": "久保建英", "number": 8, "position": "前锋"},
+        {"name_cn": "堂安律", "number": 10, "position": "前锋"},
+        {"name_cn": "中村敬斗", "number": 13, "position": "前锋"},
+        {"name_cn": "伊东纯也", "number": 14, "position": "前锋"},
+        {"name_cn": "前田大然", "number": 11, "position": "前锋"},
+        {"name_cn": "盐贝健人", "number": 26, "position": "前锋"},
+        {"name_cn": "后藤启介", "number": 9, "position": "前锋"},
+        {"name_cn": "铃木唯人", "number": 17, "position": "前锋"}
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "country": "挪威",
+    "head_coach": "索尔巴肯",
+    "players": [
+        {"name_cn": "尼兰德", "number": 1, "position": "门将"},
+        {"name_cn": "塞尔维克", "number": 13, "position": "门将"},
+        {"name_cn": "唐维克", "number": 12, "position": "门将"},
+        {"name_cn": "瑞尔森", "number": 26, "position": "后卫"},
+        {"name_cn": "戴维·沃尔费", "number": 5, "position": "后卫"},
+        {"name_cn": "阿耶", "number": 3, "position": "后卫"},
+        {"name_cn": "黑格姆", "number": 17, "position": "后卫"},
+        {"name_cn": "厄斯蒂高", "number": 4, "position": "后卫"},
+        {"name_cn": "布约尔坎", "number": 15, "position": "后卫"},
+        {"name_cn": "马库斯·彼得森", "number": 16, "position": "后卫"},
+        {"name_cn": "隆奥斯", "number": 24, "position": "后卫"},
+        {"name_cn": "法尔切纳", "number": 25, "position": "后卫"},
+        {"name_cn": "拉斯姆斯·贝格", "number": 19, "position": "中场"},
+        {"name_cn": "厄德高", "number": 10, "position": "中场"},
+        {"name_cn": "桑德·贝格", "number": 8, "position": "中场"},
+        {"name_cn": "托斯特维特", "number": 2, "position": "中场"},
+        {"name_cn": "帕特里克·贝格", "number": 6, "position": "中场"},
+        {"name_cn": "莫滕·托尔斯比", "number": 18, "position": "中场"},
+        {"name_cn": "奥尔斯内斯", "number": 14, "position": "中场"},
+        {"name_cn": "哈兰德", "number": 9, "position": "前锋"},
+        {"name_cn": "瑟洛特", "number": 7, "position": "前锋"},
+        {"name_cn": "努萨", "number": 20, "position": "前锋"},
+        {"name_cn": "尤尔根·拉森", "number": 11, "position": "前锋"},
+        {"name_cn": "谢尔德鲁普", "number": 21, "position": "前锋"},
+        {"name_cn": "奥斯卡·鲍勃", "number": 22, "position": "前锋"},
+        {"name_cn": "海于格", "number": 23, "position": "前锋"}
+    ]
+}
